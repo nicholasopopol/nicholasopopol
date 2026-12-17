@@ -4,9 +4,13 @@ I build web products, from design to shipped code.
 <!-- Edit this line: one or two sentences about what you do. -->
 
 ### Stack
-- TypeScript · React · Node.js
-- Python
-<!-- Add or remove tools here. -->
+- **Languages:** TypeScript · Python · JavaScript
+- **Frontend:** React · Next.js · Tailwind CSS · shadcn/ui · TanStack Query · Framer Motion · Three.js
+- **Backend:** Node.js · FastAPI · Pydantic · Zod
+- **Data:** PostgreSQL · Drizzle · SQLAlchemy · Firebase
+- **AI:** Claude API · MCP servers
+- **Testing:** Vitest · Playwright
+- **Payments:** Stripe
 
 ### Links
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nicolaiopopol)
